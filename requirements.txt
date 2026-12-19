@@ -1,0 +1,20 @@
+# Streamlit deployment and browser-recorded audio
+streamlit>=1.41,<2
+
+# OpenAI chat, speech-to-text, and text-to-speech
+openai>=1.40,<3
+
+# Local semantic knowledge-base retrieval
+chromadb>=0.5,<2
+
+# Optional standalone FastAPI backend
+fastapi>=0.110,<1
+uvicorn[standard]>=0.27,<1
+python-multipart>=0.0.9,<1
+
+# Local .env loading
+python-dotenv>=1,<2
+
+# Project tests
+pytest>=8,<10
+pytest-asyncio>=0.23,<2
